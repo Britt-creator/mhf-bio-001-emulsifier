@@ -1,0 +1,1311 @@
+{
+  "plan": "- ESP32-S3 microcontroller for thermal control and vibration frequency management\n- Peltier heat engine with high-precision thermistor for 37C thermal stabilization\n- Ultrasonic transducer with h-bridge driver for 17 Hz resonance induction\n- Food-grade glass or stainless steel vessel with magnetic stirrer assembly\n- Peristaltic pump for precise drip-rate control during solvent exchange\n- LiPo battery and 12V boost converter for portable operation",
+  "nodes": [
+    {
+      "id": "main_mcu",
+      "name": "System Controller",
+      "pins": [
+        "GPIO1",
+        "GPIO2",
+        "GPIO4",
+        "GPIO5",
+        "GND",
+        "5V",
+        "3V3",
+        "GPIO12",
+        "GPIO13"
+      ],
+      "type": "mcu",
+      "partId": "3afa5bce-7718-4e81-a9ef-39358732c5b5",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=ESP32-S3-DevKitC-1&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://cdn-shop.adafruit.com/640x480/5364-00.jpg",
+      "quantity": 1,
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "3V3,5V,GND,UART0_RX,UART0_TX,I2C_SDA,I2C_SCL,GPIO1,GPIO2,GPIO3,GPIO4,GPIO5,GPIO6,GPIO7,GPIO8,GPIO9,GPIO10,GPIO11,GPIO12,GPIO13,GPIO14,GPIO15,GPIO16,GPIO17,GPIO18,GPIO19,GPIO20,GPIO21,GPIO26,GPIO33,GPIO34,GPIO35,GPIO36,GPIO37,GPIO38,GPIO39,GPIO40,GPIO41,GPIO42,GPIO43,GPIO44,GPIO45,GPIO46"
+          }
+        ],
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B09MHP42LY?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$15",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005010373962338.html?pdp_npi=6%40dis%21USD%2114.66%217.33%21%21%2199.11%2149.55%21%402141149b17793326096504779e0fcd%2112000052183962985%21affd%21%21%21%211%210%21",
+            "price": "$7.33",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.adafruit.com/product/5364",
+            "price": "$19.95",
+            "vendor": "Adafruit"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0FDG3WJDX?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$17",
+            "vendor": "Amazon"
+          }
+        ],
+        "documentationUrls": [
+          {
+            "url": "https://www.adafruit.com/product/5364",
+            "title": "Product Page (Adafruit)"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B09MHP42LY?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "48x28x13mm",
+      "description": "ESP32-S3 Development Board for primary robot control and sensor data processing.",
+      "productName": "ESP32-S3-DevKitC-1",
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=ESP32-S3-DevKitC-1",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRywSGe9S9uiq6Wo80h5kTMUZXv7MBrAWPYHpr8wG7khLyUBU0A7FKOvFCqo3enAECwkHZqAbPjOsf2vpyGBa1Aqz1UHZU0OScdiq8IdGUK76DjdO6jp44AY0ka8w2dnjAmsvRqtNinC0IZR8wD765Uybb6M3dqy1bzcQezV1MOeV2ceQwXyS8zoV3g20vaLp8F3rU1EGsg4NW71mxqdviPGsf0Xxcfa8d4LXOSOfXNAwZBIHr0qRVUY0YpPxYO66B3SKcOXqqryvFnQibN300RrnJzkXwb3ygeN06BsF2zMXhVxZtXliHWG0XDNQ25WpTVusyHkXEqWoT9fxOYVBsFUW7Ea4vAJCnWffvyVyLanPgoQKJdOXgB6fEG9dnvxAVyLaLaz3OTzP1vxjjGQkUNnOsorVeavZZm1MovrOiEaiIlAZu6Jv8lNSs76Vt3hWn8wncoPxdd1sLUgFygfWGQissv6AN0vr3roijMezDrL84fyFv3CxLbaYlagZlLO2h4f1ejbt3p07u2XZACgT1GtFL4EQg2cjrPKoiROrexUwD8I5QhW0I2mjN79KeN0LPE7Oy78CCvtw8kHYXYMOM6OHEYt0QMwclZrHzeOYPgnsFsSWj4JbJYXgWNpislXek6Q8z7nPEj6XKKAZUJ2mvUX",
+      "estimatedCost": 8
+    },
+    {
+      "id": "resonance_actuator",
+      "name": "17Hz LRA Pulse",
+      "pins": [
+        "POS",
+        "NEG"
+      ],
+      "type": "actuator",
+      "partId": "caa0a817-3fdc-4c67-bd6f-86f7191be553",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Vybronics+VLV061114A&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://imgs.search.brave.com/pEpwa6dkE80iw28Jy8pQQsD3Wxr8N9Q7wEcpx0D2sj8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5lcnNhZWxlY3Ry/b25pY3MuY29tL3N0/YXRpYy8yMDI0MDQy/OC92eWJyb25pY3Mv/dmx2MDQxMjM1bC1s/MjAuanBnP3gtb3Nz/LXByb2Nlc3M9aW1h/Z2UvZm9ybWF0LHdl/YnAvcmVzaXplLHBf/MjU",
+      "quantity": 1,
+      "amazonUrl": null,
+      "dimensions": "11x6x14mm",
+      "productName": "Vybronics VLV061114A",
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=Vybronics+LRA",
+      "aliexpressUrl": "https://s.click.aliexpress.com/e/_c3q3DYDJ",
+      "estimatedCost": 5.5
+    },
+    {
+      "id": "lra_driver",
+      "name": "Haptic Driver",
+      "pins": [
+        "SDA",
+        "SCL",
+        "GND",
+        "VIN",
+        "OUT+",
+        "OUT-"
+      ],
+      "type": "module",
+      "partId": "b690d2a6-e440-4f93-839e-b78b94ee6636",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=DRV2605L+Haptic+Controller&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/41P0A2wvu5L._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B083G1MCYZ?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$11.81",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005008520770064.html?pdp_npi=6%40dis%21USD%214.59%214.09%21%21%214.59%214.09%21%402140da8b17799481393832326e103e%2112000045540493168%21affd%21%21%21%211%210%21",
+            "price": "$4.09",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B083G1MCYZ?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "18x18x3mm",
+      "description": "I2C driver for controlling the LRA with precise tactile patterns.",
+      "productName": "DRV2605L Haptic Controller",
+      "purchaseUrl": "https://www.adafruit.com/product/2305",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxwWayJVpgQB3ocoYn7fnLgINh1q8ygKGFJQ0sPJs7iBQ7568BulFVG2k34OqZNpCYInmj7mNL2LPKFq2fawx5vHc7MJJPTxxr7fi0DEBEEbIU3xwLS9rdlAG69BXVTcqWhvswuMOc6cj8nsEE6Mp2iiiXvj3cGSVR4xOLaXk78oOhfEI7uVDJmNUYoz4ACJToo6zLFioUqZu6nXVjuLE6vWxnj9t0io26RZJGeAAferWQHQ028h1KdByMWxddH4sm9OmHLEWVDEaPmElGeetl7TMUXn8p5WH6dsclCxYacsMQSDmRPxaukWSgu4stkhb449Gf37OBqmKMVh9H88zNDomQdXzzmraMEzT0EhIbUUhA5uhpLZDZxLiFJFw8UyNb7UQDbcHrYWMs3dRlnP7f4m2Fv1oS19gTldD7lV3H376aLQfW0Rl6rT8nO7xDkmNF49He08GHUwR4eJNv7m9y8KiN4yanJ5k4Ibe4hQxJoKzLpD7GA9iyJUL2K4JyPrd8z0EUr7Q7yxDKKMEBTQhQOVAf0fYCVQdEwamdHDdcQOplMnLExsjRFWFtgjIIzK2wIIgzGQfGnwoJC1k4bgyfcJiFnEJTxu2TWLEE34LuByxMjMrj1MAFjzF9caF0EgOfwYtf7KPAiT4aPo2GBGsjbYf",
+      "estimatedCost": 7.95
+    },
+    {
+      "id": "thermal_sensor",
+      "name": "Jacket Thermistor",
+      "pins": [
+        "VCC",
+        "DQ",
+        "GND"
+      ],
+      "type": "sensor",
+      "partId": "8fe5a90a-a64f-43f5-aea7-10100450d22c",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=DS18B20+Waterproof+Probe&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://cdn-shop.adafruit.com/640x480/381-01.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B0FLDRGXZD?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$9.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005007038546046.html?pdp_npi=6%40dis%21USD%216.36%213.18%21%21%2143.04%2121.52%21%402101611117795368068308111e108f%2112000039179671896%21affd%21%21%21%211%210%21",
+            "price": "$3.18",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.adafruit.com/product/381",
+            "price": "$9.95",
+            "vendor": "Adafruit"
+          }
+        ],
+        "documentationUrls": [
+          {
+            "url": "https://www.adafruit.com/product/381",
+            "title": "Product Page (Adafruit)"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0FLDRGXZD?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "6x50mm",
+      "description": "Detects water temperature for coral bleaching risk, OneWire protocol.",
+      "productName": "DS18B20 Waterproof Probe",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JyaFkPjb63QZKoCmuxARXDkLY1Of3teSDg42cZV6siCMuuY7DHmjIM8gz2Go4oBGkbR33bH6cVH8fp25Rfl75NExqA0Kq9giFIONDYqwoIfNU2uOCBW65BCdYWD5510ybK8ZnL57bYav8UHOh5tNCv5RxUb6YhnJdZ9nUvV9GksT7ARSUDb87d8buBjhqaroQdVWJZMEQodUMhBbfppQSm4Olhmid5mX2l1g0IahISwpZfSFFfYi8rjMTOu9JX7TOEA2MiTvT1xtvrGg0t5rZNKiQtwLcHPdGyXMvPVVSh8KjQt00wetTzrNsKXVvKyFo5gfYFcvZtjJmtScfY2lp4WcFjQVHSCwWNOybw7Mghxsziebu8JFgbkmDR1vYEmSitIFRseaTATKIxHt1hGpwVoggXUN3l7N73BoJOjp2LreyhlXee7crSsNN5L1vs3udqoOXNBPOZmXOrkrMRttSec8kTqbfYMKXUlGKiu4tzdlh0LFNObRJSUbrcO0iIV5TRla9u0UTqBjZXvnAdcjs6lfdzgYZcrT0RVZQAFocPAil74rdPDQMeDG8YJxMwCFh82YNwHmvmL2FXSU0yOy4azSZiDtI6B40QcUfzZlMelCtWVfg5pfxdCdJUZmVBahKN5dcpbsAGXVo2qsOMXsyUrSL",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JyaFkPjb63QZKoCmuxARXDkLY1Of3teSDg42cZV6siCMuuY7DHmjIM8gz2Go4oBGkbR33bH6cVH8fp25Rfl75NExqA0Kq9giFIONDYqwoIfNU2uOCBW65BCdYWD5510ybK8ZnL57bYav8UHOh5tNCv5RxUb6YhnJdZ9nUvV9GksT7ARSUDb87d8buBjhqaroQdVWJZMEQodUMhBbfppQSm4Olhmid5mX2l1g0IahISwpZfSFFfYi8rjMTOu9JX7TOEA2MiTvT1xtvrGg0t5rZNKiQtwLcHPdGyXMvPVVSh8KjQt00wetTzrNsKXVvKyFo5gfYFcvZtjJmtScfY2lp4WcFjQVHSCwWNOybw7Mghxsziebu8JFgbkmDR1vYEmSitIFRseaTATKIxHt1hGpwVoggXUN3l7N73BoJOjp2LreyhlXee7crSsNN5L1vs3udqoOXNBPOZmXOrkrMRttSec8kTqbfYMKXUlGKiu4tzdlh0LFNObRJSUbrcO0iIV5TRla9u0UTqBjZXvnAdcjs6lfdzgYZcrT0RVZQAFocPAil74rdPDQMeDG8YJxMwCFh82YNwHmvmL2FXSU0yOy4azSZiDtI6B40QcUfzZlMelCtWVfg5pfxdCdJUZmVBahKN5dcpbsAGXVo2qsOMXsyUrSL",
+      "estimatedCost": 4
+    },
+    {
+      "id": "peltier_element",
+      "name": "Jacket Heat Engine",
+      "pins": [
+        "RED",
+        "BLACK"
+      ],
+      "type": "actuator",
+      "partId": "be7febaa-0340-42a3-8611-440d918542cc",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=TEC1-12706+Peltier&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/31m5XLe8BUL._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B07PFBNLY7?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$11.8",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005006996982746.html?pdp_npi=6%40dis%21USD%218.22%214.03%21%21%2155.40%2127.15%21%4021013cc617807914634203614e0fe7%2112000038990997104%21affd%21%21%21%211%210%21",
+            "price": "$4.03",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B07PFBNLY7?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "40x40x4mm",
+      "description": "Thermoelectric cooler/heater for the surface cup holder.",
+      "productName": "TEC1-12706 Peltier",
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=TEC1-12706",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0Jxg3yB0i8oSvzXAhACShFqGR4LKWAiuphclJ0yIFAidypCBCgHZnZq03fm3N7l0jZoE0BrDeEWp9BkB8poHE3KNQ730GeaHmA4fZtSAWh56BqGNH89iqInsU4LwcJKXqcK0y9pHQm6pNsOlcEUic1VSnDpMjV6tMSkpLlUpOQtLlG420cRb9TkEj0iZxzw8oG8T1Qh31KWEfITOGFWcar38JGQpwFFFqLnq8LvNPFDwxljfj7x9MDZhA6b5RXLd04fO1KiDHFEVMbQPMIgTmTSDwoY25LKrJyDVqT00nkIfh2rD2tbC049TzGyUJLeuSVDkqRj6MjVk62oflZwPpZZcdXPdCJhewnKFzgRi6rKoV5utm73o2JSeONpujtN14jTjYNmAZ06FZFaJf4oGqP9wkylaCwtPKcmO1xYomS80KjKcDnaqPdTDJey4Pc1u0pEGJy7icQkXVlZOO1dSRLI2dUmojGQ5hKcfTU6TzvMVwOuXgyBVgLYEQiOh7BdszDjBLsEcYri2vBfwALNX7BfBr2gvtRompXKx91R00cSXsELZtobeOrXAI2JMWnOgM0AhcaLtuqKhFFFUBjXbLIFCRxP5j9XBy5bbphyI27UDhdrcxnH7XnJfbDWIbUAtmX9zwiMUrGcJAE6RzXB0BeIj0J",
+      "estimatedCost": 12
+    },
+    {
+      "id": "peltier_driver",
+      "name": "Thermal Power Stage",
+      "pins": [
+        "PWM",
+        "EN",
+        "VCC",
+        "GND",
+        "M+",
+        "M-"
+      ],
+      "type": "module",
+      "partId": "f7139c75-9964-444e-8e39-d29ef3311f92",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=BTS7960+43A+H-Bridge&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/41qmRSsRb1L._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.aliexpress.com/item/1005007038406337.html?pdp_npi=6%40dis%21USD%2113.11%216.56%21%21%2188.44%2144.22%21%402101611117797047046416935e0e1c%2112000039180029687%21affd%21%21%21%211%210%21",
+            "price": "$6.56",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B099N8XS5P?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$17.99",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B099N8XS5P?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "50x50x43mm",
+      "description": "High-current PWM driver to control the intensity of the Peltier cooling element.",
+      "productName": "BTS7960 43A H-Bridge",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxIoeoNJ5saBcWMGYfvvHH7SymRuPQpLRIeH6VKnMbzI9RnbjnzrAjqPCZOWEmfFH6FfmUHVJg9hGmT9fEvb0Eyy55vOH9F324uwSKqa5hwdhKjRnWctsSCydKItNwALF33oawJVLIlcqJ9jfS3j6cjyn14Ztj3GxXH7fMMsgHtbbosLmhDGzGKqFoZ74A8pKPG8NgzyCm1TqrCuY9MWjz7vcvbXJa0BMPjQ0uQ6hxQoGU5KFPNxZ16DrFJHZwfsYDBoQB4bAzzeD2zNYdubpRaEQgJMCiO3rMfmtLv8WNXJ5Gq6rQ9KBRi9RZWGdRpumXAaeS9hQVlFyr0VzdCqCyMy45Ce2fOGdnTfhbZ80vnYVeN4GH6NuDiGwVu4An4gXZc18pcpHnyNpAHovAPfoERLqI1nLJWJCoOwn8lxo6IVQLZ9GZmlXbpdQq84jWVq1SiAVIkMjrStF0CkrH0em1dcfgZGNMkcST4hDpu7YAcn8TNnftTjm7jI5mT4d5yawHO3XeD4QGDxWRM8Hidk6FXDPErT8JAOcIUVQ2cIDAvvYLZ8YGkesyTZC1Qddth5iVpzIU3ujuWczm82M8Gwt2zfiMI3hDj6oP1ljd9eK7iEJlvVSztyqudUuG73Qhi55Z0DOi9PyMCRdIog3fsbwNBQL",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxIoeoNJ5saBcWMGYfvvHH7SymRuPQpLRIeH6VKnMbzI9RnbjnzrAjqPCZOWEmfFH6FfmUHVJg9hGmT9fEvb0Eyy55vOH9F324uwSKqa5hwdhKjRnWctsSCydKItNwALF33oawJVLIlcqJ9jfS3j6cjyn14Ztj3GxXH7fMMsgHtbbosLmhDGzGKqFoZ74A8pKPG8NgzyCm1TqrCuY9MWjz7vcvbXJa0BMPjQ0uQ6hxQoGU5KFPNxZ16DrFJHZwfsYDBoQB4bAzzeD2zNYdubpRaEQgJMCiO3rMfmtLv8WNXJ5Gq6rQ9KBRi9RZWGdRpumXAaeS9hQVlFyr0VzdCqCyMy45Ce2fOGdnTfhbZ80vnYVeN4GH6NuDiGwVu4An4gXZc18pcpHnyNpAHovAPfoERLqI1nLJWJCoOwn8lxo6IVQLZ9GZmlXbpdQq84jWVq1SiAVIkMjrStF0CkrH0em1dcfgZGNMkcST4hDpu7YAcn8TNnftTjm7jI5mT4d5yawHO3XeD4QGDxWRM8Hidk6FXDPErT8JAOcIUVQ2cIDAvvYLZ8YGkesyTZC1Qddth5iVpzIU3ujuWczm82M8Gwt2zfiMI3hDj6oP1ljd9eK7iEJlvVSztyqudUuG73Qhi55Z0DOi9PyMCRdIog3fsbwNBQL",
+      "estimatedCost": 15
+    },
+    {
+      "id": "drip_pump",
+      "name": "Drip-Rate Pump",
+      "pins": [
+        "POS",
+        "NEG"
+      ],
+      "type": "actuator",
+      "partId": "234ca4f4-714e-45f2-80b0-eac69b6cac6c",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=12V+Micro+Peristaltic+Pump&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/31iC9YwLFqL._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B092Z9HR3D?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$9.98",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005008660235628.html?pdp_npi=6%40dis%21USD%2123.29%2110.95%21%21%21157.56%2174.05%21%400b8ded7b17794704529708107e104a%2112000046136013288%21affd%21%21%21%211%210%21",
+            "price": "$10.95",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B07GWJ78FN?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$9.98",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B092Z9HR3D?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "65x40x40mm",
+      "description": "Delivers fresh synthetic amniotic fluid to the embryo chamber.",
+      "productName": "12V Micro Peristaltic Pump",
+      "purchaseUrl": "https://www.amazon.com/dp/B092Z9HR3D?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxgT9Z2XCyA45fyOz6riuRjHOfqrwWfup2vsBvyLWjoUniusFLVF35M7PPSEmcPRcJMTiRZ5PVuCaZipOmCxNE7rYRWbhhJeVmFyaI0w73cFdqEGAHG5F56D4NUym0XK4zEha7pTlzMiJ7AIyFsXBkGgTiySTimUmrCbICr8QBaou3OgYWTMFA1WAcx0LQJ3hL1IBKzXABtYOn8fNkJvx8aInUNoQJCZ5TprKdOHWkaK94bSyPyYecEd1GxZyy6zqUfGvht9paZE6BrQqstarKRTwI0zVxboGq1zdBjs94nUuw2dUtRIOVxfkW7AZ3fm9DqnYIW77ZYgMgNF0YGfNxjf5ZSBstUYoYwDj1gqMkihRsRQCoM6uiEeSMBkB6X1Ac8qAqsRvJ4w2Fx9thsanKz03SkfX9A1DeO7ud1rJgCp99Cbz7tRs3Nk5kq0f2orij84cUxbJTuphLKRDJcQBu9AV7kJrJMA1YejFX54mVtYZeoNpt10EnFFnr6G5uwtcf3eMd5ILjIcgawUVTqcW52F7CNkUNSIaGkNBHmCDcsIR7B7EEWYQPFs3zB274Tug2cg2DjohrF3jzLPfw7Gru1jS2fmhMzXms1mK5pqULm619jqDyrhUx6hsX1wbNFCholjfYzvR7ge3xM7lQImko4yx",
+      "estimatedCost": 14
+    },
+    {
+      "id": "power_regulator",
+      "name": "12V Boost Converter",
+      "pins": [
+        "VIN+",
+        "VIN-",
+        "VOUT+",
+        "VOUT-"
+      ],
+      "type": "power",
+      "partId": "1a646c19-2895-4287-b768-749474db27a4",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=MT3608+Boost+Module&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/510GkqLKT+L._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B089JYBF25?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$6.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005007037800897.html?pdp_npi=6%40dis%21USD%2112.00%216.00%21%21%2181.20%2140.60%21%40210152bd17794871912922606e0e8f%2112000039179115475%21affd%21%21%21%211%210%21",
+            "price": "$6",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B089JYBF25?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "36x17x14mm",
+      "description": "Steps up battery voltage to a stable 5V.",
+      "productName": "MT3608 Boost Module",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRURc0l0S1P188RqxdKQXl61T15Z3tLRZNsqa6foqthLHEE2GOSerGuPG2P8fLD8OUbMqM7rBRaiy02XjVU59bEuP1PpmFZtcC8QI6ERdXTf1My2lDVOKwiqA5lyH7rxCDRI66knHNkEpojRUo9IbSF3vgifNj6s6CvFDeZq0OkI6UanbcnA0mdQMo4f06wjkq0TZ0SxzLd7Qqa7oeLIhb4crNOM2SwodaMfULySbM5zv4NuE7bpmMiOhUOePwNAsAOzPZn6YdlSB91QH69UFt9EPKrb2UaZFsrBOBmcfV7nwLLIaCBG3H6ilEZB0dgJCjTJWpEwr0cWIwHxt7Mo3kGvflq2XmZWEaPzirhRyjSkv4XzpTN75CzAC5O1TJt2ucYaSVl7Skt8Cwuw3ef7Ju8KtBZSaWSXGNaHgPgtlLToV1DoDyIiOFcm3saJoTBG22Iu6vLaIBamabHdQjbmfFp48wdEA6co8UPnTVGVD6hsKSxS8AYkEbeSQokIRDnl54TWi9em0ZvjzWtkBpI2urb0iEVHASYNlOebMJe88blZ9KdiGQVtX0kecoRuRZUnxBt4r7ktO3pBni5ulbs6WXA1gy4aTXSy4UpwEacDFaIOsMpgEdU5bXS9mX35woNvXQucYObeDnz4Hd64wWvNJde3",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRURc0l0S1P188RqxdKQXl61T15Z3tLRZNsqa6foqthLHEE2GOSerGuPG2P8fLD8OUbMqM7rBRaiy02XjVU59bEuP1PpmFZtcC8QI6ERdXTf1My2lDVOKwiqA5lyH7rxCDRI66knHNkEpojRUo9IbSF3vgifNj6s6CvFDeZq0OkI6UanbcnA0mdQMo4f06wjkq0TZ0SxzLd7Qqa7oeLIhb4crNOM2SwodaMfULySbM5zv4NuE7bpmMiOhUOePwNAsAOzPZn6YdlSB91QH69UFt9EPKrb2UaZFsrBOBmcfV7nwLLIaCBG3H6ilEZB0dgJCjTJWpEwr0cWIwHxt7Mo3kGvflq2XmZWEaPzirhRyjSkv4XzpTN75CzAC5O1TJt2ucYaSVl7Skt8Cwuw3ef7Ju8KtBZSaWSXGNaHgPgtlLToV1DoDyIiOFcm3saJoTBG22Iu6vLaIBamabHdQjbmfFp48wdEA6co8UPnTVGVD6hsKSxS8AYkEbeSQokIRDnl54TWi9em0ZvjzWtkBpI2urb0iEVHASYNlOebMJe88blZ9KdiGQVtX0kecoRuRZUnxBt4r7ktO3pBni5ulbs6WXA1gy4aTXSy4UpwEacDFaIOsMpgEdU5bXS9mX35woNvXQucYObeDnz4Hd64wWvNJde3",
+      "estimatedCost": 2.5
+    },
+    {
+      "id": "battery_pack",
+      "name": "System Power",
+      "pins": [
+        "V+",
+        "V-"
+      ],
+      "type": "power",
+      "partId": "bcc190a9-6626-4c88-950c-4ffa309c1aa9",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=3.7V+2500mAh+LiPo&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/4103-CXUNGL._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B07Y1Q2629?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$54.89",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005011557649682.html?pdp_npi=6%40dis%21USD%2193.31%2146.65%21%21%21632.64%21316.32%21%402151fd2c17793304654961006e0e49%2112000055916982137%21affd%21%21%21%211%210%21",
+            "price": "$46.65",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B07Y1Q2629?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "50x34x10mm",
+      "productName": "3.7V 2500mAh LiPo",
+      "purchaseUrl": "https://www.adafruit.com/product/328",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRvTgdYHM22mxL7XfUbfAqQe6cGuzBAFdZatuGXXrzVyPBGi2EXNApn92AyvtHwXBtDuNOqZ9Gwek2BbOmWW1AQFN4x7RrSMGEgtvXQzIAiWH6wObj7tscVdezCGmqquEa02gJPfH8hJaMq3jhCHu60i2uKeHHrcJQ17PORBOgBFAWMTOZjMse7uYnpPlDQbkK0oyatqBCoAxPq9u3EApNeGuJUei7GRVvFe3gH6f99Liru7TOTpqkyuIhf5LsWlRwsZX3Qw3ynvzQHqkipYCDJIPWiQXcopNjMJu6NrbHngqTwTTZhu1lqbtsdA4JwHGf1v3ObhQIlQxqZl1uaxtCj6OIkpv5yBt6XaC3zsKLjTm34PdJzOamBoDvhbsDjJbYKVmmj7oe8JMe1eqwoeVagabwV8lE5Na8YiPPNtgxmtmPnlzxxAqtLm05pmlqwN8BO4HZqyB7NoX2TAVaGowSVNoaBOTKyL62S9qCk0iz5p45X4REO9nSsJ36gKcjPuOcaL77DgKzz4rvmsU9Gf3Ex1AHI8lDAmuJ6fRli3fG9lJmCsDMJ7ABElQmvouVm8zJP2HQv5ddQ2VpZGpnfKJOjyWs0TuQVyIYZZJr98pPIMtpjB70shsgxbFgxS9khUhoOMatbKmxOpSqW52G9ZUMB1",
+      "estimatedCost": 18
+    },
+    {
+      "id": "main_chassis_base",
+      "name": "Mandala Base Plate",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "dimensions": "180x180x12mm",
+      "description": "The foundational hex-geometry plate housing the internal electronics and supporting the water jacket.",
+      "purchaseUrl": "https://www.amazon.com/s?k=PETG+filament+1.75mm",
+      "estimatedCost": 4.5,
+      "printSettings": "30% infill, 0.2mm layer"
+    },
+    {
+      "id": "reaction_vessel",
+      "name": "Central Reaction Vessel",
+      "type": "structural",
+      "partId": "47eb476c-cb55-442c-af0f-a4be25fce9cf",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Borosilicate+Glass+Beaker+50mL&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "material": "Borosilicate Glass",
+      "quantity": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0D899KZ7F?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "45x45x60mm",
+      "description": "High-purity glass vessel for the 7:8 fractional resonance nucleation and solvent exchange.",
+      "productName": "Borosilicate Glass Beaker 50mL",
+      "purchaseUrl": "https://www.amazon.com/s?k=50ml+glass+beaker+borosilicate",
+      "estimatedCost": 8,
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0Jxw3Qb0MtEraYQkAd2TXEApzPPupDrlKuF0wR3lCMhvIIZ1gwI00BtUH9rISTi89LpTYp11ynqRKordlhahAmopoTpRT3nvp4YjE9pmkxQfLLkNo2KlVAAL9wO8aHzH71QIRoCM9PoGZhSaLdD0xwp7SARXqICgnSJijhcPdp0RX1wy88DZEvpWb9K17pc6bayaOwvhBTnqgKSjioHxogd7b561F8LJxyshEqktcKhYBKvnuPfQYw1uNOezIUua2nDwv4o44hJWZj2E2JzBWQtX4jLdhfS2FxqwpbYB05ikwAetNqhfxpoPE0bX61vL8YnlGuTs6qX7ArMoZFKYhdHv3Ls2R3Cd4G64t2NtPaRr6DajZguJCmmhw8cfAQpNkiQ2GKLc9T5BuUdkAMH0uzUoKzPIiyJ1K6hdvWaI6h7tbJZdyL9u4hCijysJaUFF3SexIdmTPSKBXn0GQMbS4awkxbyLHpUHJs5wXY0UANKJ9AyiIYNgcBVxyOxLuWdKH2MnDRJUVpm3idp5NAddBL02VsdBRpW9AIyQxOLlGDWZj8xGIq8LxLha8OD78WWvop7LsQkaUlIMlps4GLRmhpchsW7dVs2Q6osQFYcq5qlKj4LJ0cNeoRpu0Dp4HlGadS1jpCojxUUsCjwnLnLKwLCFYB"
+    },
+    {
+      "id": "water_jacket_housing",
+      "name": "Thermal Water Jacket",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "peltier_element",
+      "dimensions": "70x70x50mm",
+      "description": "Insulated double-walled enclosure that circulates heated water around the reaction vessel.",
+      "purchaseUrl": "https://www.amazon.com/s?k=PETG+filament+clear",
+      "estimatedCost": 6.2,
+      "printSettings": "100% infill, 0.15mm layer, watertight"
+    },
+    {
+      "id": "lra_resonance_mount",
+      "name": "17Hz Actuator Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PLA",
+      "quantity": 1,
+      "mountsFor": "resonance_actuator",
+      "dimensions": "25x25x10mm",
+      "description": "Rigid mount designed to transfer 17Hz vibrations directly from the LRA to the vessel base.",
+      "purchaseUrl": "https://www.amazon.com/s?k=PLA+filament+1.75mm",
+      "estimatedCost": 1.2,
+      "printSettings": "100% infill, 0.1mm layer"
+    },
+    {
+      "id": "mcu_mounting_bracket",
+      "name": "ESP32 Controller Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PLA",
+      "quantity": 1,
+      "mountsFor": "main_mcu",
+      "dimensions": "50x35x15mm",
+      "description": "Secure bracket for the main system controller with integrated cable management.",
+      "purchaseUrl": "https://www.amazon.com/s?k=PLA+filament+1.75mm",
+      "estimatedCost": 0.85,
+      "printSettings": "20% infill, 0.2mm layer"
+    },
+    {
+      "id": "pump_housing_mount",
+      "name": "Drip Pump Bracket",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "drip_pump",
+      "dimensions": "40x45x60mm",
+      "description": "Vertical mount for the peristaltic pump to ensure gravity-assisted microfluidic flow.",
+      "purchaseUrl": "https://www.amazon.com/s?k=PETG+filament+1.75mm",
+      "estimatedCost": 2.1,
+      "printSettings": "40% infill, 0.2mm layer"
+    },
+    {
+      "id": "battery_enclosure",
+      "name": "Power Cell Housing",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "ABS",
+      "quantity": 1,
+      "mountsFor": "battery_pack",
+      "dimensions": "100x40x30mm",
+      "description": "Protective compartment for the LiPo battery and 12V boost regulator.",
+      "purchaseUrl": "https://www.amazon.com/s?k=ABS+filament+1.75mm",
+      "estimatedCost": 3.4,
+      "printSettings": "25% infill, 0.2mm layer"
+    },
+    {
+      "id": "microfluidic_tubing",
+      "name": "Precision Drip Line",
+      "type": "mechanism",
+      "partId": "52dc5f37-e161-4f8b-b1b6-3f5585dc06b2",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Food-Grade+Silicone+Tubing+2mm+ID&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/31V3EFFeM4L._SL500_.jpg",
+      "material": "Silicone",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.aliexpress.com/item/1005009249470510.html?pdp_npi=6%40dis%21USD%211.82%211.09%21%21%211.82%211.09%21%400b8ded7b17795805840372919e0f76%2112000048472367399%21affd%21%21%21%211%210%21",
+            "price": "$1.09",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B08PTXMNCN?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$8.99",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B08PTXMNCN?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "2x4x500mm",
+      "description": "Bio-safe tubing for the pressure-regulated ethanol/THC delivery.",
+      "productName": "Food-Grade Silicone Tubing 2mm ID",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxwIGKZXqmRGRsM2waP0RAdb6YPdEqT5SgVcicMtJSNrPJWJf8QdImeG5T1lfzmjsQDiSYlOURoTHLdBpJcgSiBeOueCLTFwzON3MQ7SIgPpcsU73sF5Zq6eXKIL6UxvGadftz7U1wZIMr5y2cnFQNUEzc5DSyjvyM7ZtV68PoigBOF45KtGuUg52wLkdhhAfXkBJeexHegVMS1HKN9tCQyKFUazF2cBwdzvVLuQf2GBASCVvVe17ZKO0Syff2AsWV8XtWsLzVysYefQDb0tqJ3pb33cF8TB1MdlnsFfLyPKQiOohiHzKdSv1N2lPhabwrRjzaZmOeUY5VUG2xpUv0FEUAvj67e9DseeC7gtrTBW3p942YX3q7WwRwEHvj4S3str0JzUzlsdzeNO0jwguu94KqncPF9hKxs1xNhSEbCmEE4RPPtP10vBvU1p5yICAc3XgeJJz2qSDehiTvTs9CTtfKj5pj3yomaN7YiaDZD8eTjcWRVVieaYyWTPsQcSRckx8ugTf6hklEsdJwGWRyAirtHatQQA1abFiASzL0dhaqNtGcLdghRPbOlKFtbmIxJqQyuPfe6Nui5qETF6Zc8F8ztprMT0AFa8V5AVfbkOeu0zWVfyJvfdzu8u6yHTy7bRQ8zzYdEfgHLxlc9H8y7Fz",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxwIGKZXqmRGRsM2waP0RAdb6YPdEqT5SgVcicMtJSNrPJWJf8QdImeG5T1lfzmjsQDiSYlOURoTHLdBpJcgSiBeOueCLTFwzON3MQ7SIgPpcsU73sF5Zq6eXKIL6UxvGadftz7U1wZIMr5y2cnFQNUEzc5DSyjvyM7ZtV68PoigBOF45KtGuUg52wLkdhhAfXkBJeexHegVMS1HKN9tCQyKFUazF2cBwdzvVLuQf2GBASCVvVe17ZKO0Syff2AsWV8XtWsLzVysYefQDb0tqJ3pb33cF8TB1MdlnsFfLyPKQiOohiHzKdSv1N2lPhabwrRjzaZmOeUY5VUG2xpUv0FEUAvj67e9DseeC7gtrTBW3p942YX3q7WwRwEHvj4S3str0JzUzlsdzeNO0jwguu94KqncPF9hKxs1xNhSEbCmEE4RPPtP10vBvU1p5yICAc3XgeJJz2qSDehiTvTs9CTtfKj5pj3yomaN7YiaDZD8eTjcWRVVieaYyWTPsQcSRckx8ugTf6hklEsdJwGWRyAirtHatQQA1abFiASzL0dhaqNtGcLdghRPbOlKFtbmIxJqQyuPfe6Nui5qETF6Zc8F8ztprMT0AFa8V5AVfbkOeu0zWVfyJvfdzu8u6yHTy7bRQ8zzYdEfgHLxlc9H8y7Fz",
+      "estimatedCost": 5.5
+    },
+    {
+      "id": "assembly_screws_m3",
+      "name": "Structure Fasteners",
+      "type": "misc",
+      "partId": "9889a951-bb2b-411e-ab30-0c49784a2ea9",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=M3+Stainless+Hex+Socket+Screws&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/51rdEkNrEOL._SL500_.jpg",
+      "material": "Stainless Steel",
+      "quantity": 16,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B0FG2BRXL3?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$9.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005006674897468.html?pdp_npi=6%40dis%21USD%217.18%213.52%21%21%2148.65%2123.84%21%402141149b17793306831903566e0f06%2112000040057344224%21affd%21%21%21%211%210%21",
+            "price": "$3.52",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0FG2BRXL3?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "M3x12mm",
+      "description": "Corrosion-resistant fasteners for all mechanical mounts.",
+      "productName": "M3 Stainless Hex Socket Screws",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxvwxYfcKO8oJEk51ZQQZRDk2F3yoX8GB0MixKlFBHcp5EY5RMaocSSEWvr5ej1GhiwUhADFhMkholZfZt92d3MOLPJ4VCMcCueJDoK7JaGWf0ElK3AyxAIFy6FVl07Wh7L6BPRbvKRuFmUjzYJfjxdPQta4JSutPwChFk53JtRxHN8JxUGQrCi0Yd0ieKuquias3PbWDGWgTVYdjKXJw8vOobJQkzfpLbValE8Q9WIa1VRS3cMshkzoIdFDd9pap3t1YwhAUXqeBtVfCFtINws6xGJycEcwMaWBB1miQlATeiOdEcQwIzAqPia0hvivjQvN2ObBkbszO7g4RoUQV370w6lucEcCEMQOqKoCXArwfyn0W5FfSEFA74jUw4Iqcay3nZPVMZh7dbvajkWV34J4CINF1Pk4JmfMOQ9mCkGqpdmVKTQTlqiZ7Pe0pQWge1PsERqIfkiEqP5o8HZQ9qhPcODPY61TtFQOOxePuNHeZ69CUjwe0Lig7X3oo5gEe1HCtWmcfGUbUKCXnuIK2DBFWFhP8uMF7oZrrOz2CsVBIFAa5VkkqH9OiXZUozCHSxK4iZktQqyPfgOuyJph2W177G0HY1cZaKP1GQBHKSZcw8z64Guf83H4a2gBhfLWt7GSGnGtUStfdfxwT1ETbQLGf",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxvwxYfcKO8oJEk51ZQQZRDk2F3yoX8GB0MixKlFBHcp5EY5RMaocSSEWvr5ej1GhiwUhADFhMkholZfZt92d3MOLPJ4VCMcCueJDoK7JaGWf0ElK3AyxAIFy6FVl07Wh7L6BPRbvKRuFmUjzYJfjxdPQta4JSutPwChFk53JtRxHN8JxUGQrCi0Yd0ieKuquias3PbWDGWgTVYdjKXJw8vOobJQkzfpLbValE8Q9WIa1VRS3cMshkzoIdFDd9pap3t1YwhAUXqeBtVfCFtINws6xGJycEcwMaWBB1miQlATeiOdEcQwIzAqPia0hvivjQvN2ObBkbszO7g4RoUQV370w6lucEcCEMQOqKoCXArwfyn0W5FfSEFA74jUw4Iqcay3nZPVMZh7dbvajkWV34J4CINF1Pk4JmfMOQ9mCkGqpdmVKTQTlqiZ7Pe0pQWge1PsERqIfkiEqP5o8HZQ9qhPcODPY61TtFQOOxePuNHeZ69CUjwe0Lig7X3oo5gEe1HCtWmcfGUbUKCXnuIK2DBFWFhP8uMF7oZrrOz2CsVBIFAa5VkkqH9OiXZUozCHSxK4iZktQqyPfgOuyJph2W177G0HY1cZaKP1GQBHKSZcw8z64Guf83H4a2gBhfLWt7GSGnGtUStfdfxwT1ETbQLGf",
+      "estimatedCost": 0.15
+    },
+    {
+      "id": "thermal_interface_pad",
+      "name": "Peltier Thermal Pad",
+      "type": "misc",
+      "partId": "7935a6d5-8b8a-4d1d-99c6-c9472e61e9ab",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=High+Conductivity+Thermal+Pad&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/31wFypk9dxS._SL500_.jpg",
+      "material": "Silicone Polymer",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B09DC772PR?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$11.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005008248145358.html?pdp_npi=6%40dis%21USD%216.94%213.26%21%21%2146.90%2122.04%21%402141149b17793770522536442e0f49%2112000057794038181%21affd%21%21%21%211%210%21",
+            "price": "$3.26",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B096ZNHY8F?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$11.99",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B09DC772PR?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "40x40x1mm",
+      "description": "Interface between the Peltier element and the water jacket for efficient heat transfer.",
+      "productName": "High Conductivity Thermal Pad",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxHod6AiOuLuBGpF1sQRo0XAoEyametBF36T4tOR3t9YbsALfwNSRARqTrHPeCEE78i8stH3gGSW6pbeyJTBkYjoCaO8RuBAuym8X2AeCIY1PzClGm47QDnSRbQd62bWmzVpwMtlrq80ZvqQHfFeiYw3OgsmFEWisBWumVFTyfqsThfrBlRHOzg4yPvanMAiNmL8ViweY9lOxykjePivmx77SQz9un9Wy3J7IC3jekZkthjvkzintt9g9QrNPTRh14mTPhgOAY7rrCMI352WZhlMyoSTrqxNKMbRam8TBaCEQamJaIrNSJlUU2RbsNfaAQWYWjDCWjWDCeATvRPJlPDLjHwjHa2uU50KYXSS2uZti7pPvwuXsdYkQJRtSKakUNDGBEgl9EcrWsYwRSa76K3IKJGH7yQ33RXR1i7IONlnCRSNayt7ZD0tsLKMYcM9eWfbn1YrQKjwRGbecJ9IEQLCrUX4kZWjDhW4ShMeRiDG55jkSz5PPNyAvN9RYgJyfoNpwaWnacCek9U2zMFYDiTCq7L234JXcRgybho56K4NLAHS0Mw8NSe3v8PDKat4mGibULdZh1YpYsuLKMuLLT6oNoEvLdQAyhCGDm1ErRD91o6uQvOsYEh0bNfSU5RZuHefbtLjYRO2WNoUDdOciTbXl",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxHod6AiOuLuBGpF1sQRo0XAoEyametBF36T4tOR3t9YbsALfwNSRARqTrHPeCEE78i8stH3gGSW6pbeyJTBkYjoCaO8RuBAuym8X2AeCIY1PzClGm47QDnSRbQd62bWmzVpwMtlrq80ZvqQHfFeiYw3OgsmFEWisBWumVFTyfqsThfrBlRHOzg4yPvanMAiNmL8ViweY9lOxykjePivmx77SQz9un9Wy3J7IC3jekZkthjvkzintt9g9QrNPTRh14mTPhgOAY7rrCMI352WZhlMyoSTrqxNKMbRam8TBaCEQamJaIrNSJlUU2RbsNfaAQWYWjDCWjWDCeATvRPJlPDLjHwjHa2uU50KYXSS2uZti7pPvwuXsdYkQJRtSKakUNDGBEgl9EcrWsYwRSa76K3IKJGH7yQ33RXR1i7IONlnCRSNayt7ZD0tsLKMYcM9eWfbn1YrQKjwRGbecJ9IEQLCrUX4kZWjDhW4ShMeRiDG55jkSz5PPNyAvN9RYgJyfoNpwaWnacCek9U2zMFYDiTCq7L234JXcRgybho56K4NLAHS0Mw8NSe3v8PDKat4mGibULdZh1YpYsuLKMuLLT6oNoEvLdQAyhCGDm1ErRD91o6uQvOsYEh0bNfSU5RZuHefbtLjYRO2WNoUDdOciTbXl",
+      "estimatedCost": 2.5
+    },
+    {
+      "id": "lra_driver_mount",
+      "name": "Haptic Driver Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "lra_driver",
+      "dimensions": "50x40x12mm",
+      "description": "Adapter plate for the Haptic Driver that bolts to the main chassis with M3 hardware. Includes wire-routing channels.",
+      "purchaseUrl": "",
+      "estimatedCost": 2,
+      "printSettings": "30% infill, 0.2mm layer, 4 perimeters"
+    },
+    {
+      "id": "thermal_sensor_mount",
+      "name": "Jacket Thermistor Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "thermal_sensor",
+      "dimensions": "30x30x15mm",
+      "description": "Form-fitting cradle for the Jacket Thermistor that holds the sensing surface in its rated orientation. Snap-fit retention so it can be removed for calibration without tools.",
+      "purchaseUrl": "",
+      "estimatedCost": 2,
+      "printSettings": "30% infill, 0.2mm layer, 4 perimeters"
+    },
+    {
+      "id": "peltier_driver_mount",
+      "name": "Thermal Power Stage Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "peltier_driver",
+      "dimensions": "50x40x12mm",
+      "description": "Adapter plate for the Thermal Power Stage that bolts to the main chassis with M3 hardware. Includes wire-routing channels.",
+      "purchaseUrl": "",
+      "estimatedCost": 2,
+      "printSettings": "30% infill, 0.2mm layer, 4 perimeters"
+    },
+    {
+      "id": "pressure_sensor",
+      "name": "Solvent Pressure Sensor",
+      "productName": "BMP280 Barometric Pressure Sensor",
+      "category": "electrical",
+      "type": "sensor",
+      "quantity": 1,
+      "estimatedCost": 4.5,
+      "purchaseUrl": "https://www.digikey.com/en/products/filter/pressure-sensors-transducers/412?s=N4IgTCBcDaIDYCcC0AnAtAWQDZICwA4AFAYwA0IAugL6A",
+      "description": "High-precision sensor to track the vapor-pressure equilibrium of the solvent.",
+      "pins": [
+        "VCC",
+        "GND",
+        "SCL",
+        "SDA"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=BMP280+Barometric+Pressure+Sensor&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/51NdFmJQ1WL._SL500_.jpg"
+    },
+    {
+      "id": "ssr_module",
+      "name": "Thermal PWM Relay",
+      "productName": "Omron G3MB-202P SSR",
+      "category": "electrical",
+      "type": "module",
+      "quantity": 1,
+      "estimatedCost": 6.2,
+      "purchaseUrl": "https://www.amazon.com/s?k=G3MB-202P+SSR+module",
+      "description": "Solid-state relay for noise-free high-frequency switching of the Peltier element.",
+      "pins": [
+        "CH1",
+        "DC+",
+        "DC-",
+        "LOAD1",
+        "LOAD2"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Omron+G3MB-202P+SSR&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/41FJXU1HW+L._SL500_.jpg"
+    },
+    {
+      "id": "pressure_sensor_mount",
+      "name": "Pressure Sensor Adapter",
+      "productName": "Custom 3D Printed Mount",
+      "category": "mechanical",
+      "type": "3d_printed",
+      "quantity": 1,
+      "estimatedCost": 1.5,
+      "purchaseUrl": "https://www.amazon.com/s?k=PETG+filament+1.75mm",
+      "description": "Airtight adapter to interface the BMP280 with the reaction vessel headspace."
+    },
+    {
+      "id": "emergency_stop",
+      "name": "E-Stop Button",
+      "productName": "Latching Emergency Stop Switch",
+      "category": "electrical",
+      "type": "actuator",
+      "quantity": 1,
+      "estimatedCost": 9.5,
+      "purchaseUrl": "https://www.digikey.com/en/products/filter/pushbutton-switches/199",
+      "description": "Physical latching button to break the main 12V power line in case of thermal runaway.",
+      "pins": [
+        "COM",
+        "NC"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Latching+Emergency+Stop+Switch&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/31iqTjane-L._SL500_.jpg"
+    },
+    {
+      "id": "voc_sensor",
+      "name": "Solvent Leak Sensor",
+      "productName": "SGP30 VOC Sensor",
+      "category": "electrical",
+      "type": "sensor",
+      "quantity": 1,
+      "estimatedCost": 15.2,
+      "purchaseUrl": "https://www.adafruit.com/product/3709",
+      "description": "Detects ethanol or solvent vapors to trigger automatic shutdown if the vessel seal fails.",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=SGP30+VOC+Sensor&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://imgs.search.brave.com/s91btnKvr9_TtLNYWkz6gu2KWJ40qkgHR-d88L2oJwc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9kaWdp/d2FyZXN0b3JlLmNv/bS8yMTI3OC1sYXJn/ZV9kZWZhdWx0L3Zv/Yy1hbmQtZWNvMi1n/YXMtc2Vuc29yLWdy/b3ZlLXNncDMwLW11/bHRpLXBpeGVsLWdh/cy1zZW5zb3Itd2l0/aC1sb3ctcG93ZXIt/Y29uc3VtcHRpb24t/aWRlYWwtZm9yLWFp/ci1wdXJpZmllci1z/eXN0ZW0tMjk0MTMw/LmpwZw"
+    },
+    {
+      "id": "status_ring",
+      "name": "Safety Status LED",
+      "productName": "NeoPixel Ring 12-LED",
+      "category": "electrical",
+      "type": "display",
+      "quantity": 1,
+      "estimatedCost": 7.5,
+      "purchaseUrl": "https://www.adafruit.com/product/1643",
+      "description": "Visual mandala-patterned indicator for system safety and resonance status.",
+      "pins": [
+        "DI",
+        "5V",
+        "GND"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=NeoPixel+Ring+12-LED&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Ouj4kL5OL._SL500_.jpg"
+    },
+    {
+      "id": "safety_fuse",
+      "name": "Inline Fuse",
+      "productName": "5A Blade Fuse and Holder",
+      "category": "electrical",
+      "type": "power",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "https://www.amazon.com/s?k=inline+fuse+holder+5a",
+      "description": "Protects the LiPo battery from short circuits and thermal events.",
+      "pins": [
+        "IN",
+        "OUT"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=5A+Blade+Fuse+and+Holder&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://imgs.search.brave.com/W_wUM1Szd4CeEyfr7QDTRPfsSQGXCssZ_tqrieThjxk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFvTUJpeDM0Zkwu/anBn"
+    },
+    {
+      "id": "faraday_shield",
+      "name": "ESD Shield",
+      "productName": "Stainless Steel Wire Mesh",
+      "category": "mechanical",
+      "type": "structural",
+      "quantity": 1,
+      "estimatedCost": 12,
+      "purchaseUrl": "https://www.mcmaster.com/wire-cloth/",
+      "description": "Grounded mesh cage to prevent static ignition of solvent vapors.",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Stainless+Steel+Wire+Mesh&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1"
+    },
+    {
+      "id": "estop_mount",
+      "name": "E-Stop Chassis Mount",
+      "productName": "3D Printed E-Stop Bracket",
+      "category": "mechanical",
+      "type": "3d_printed",
+      "quantity": 1,
+      "estimatedCost": 2.5,
+      "purchaseUrl": "https://www.amazon.com/s?k=PETG+filament",
+      "description": "Reinforced mount for the emergency stop button on the mandala perimeter."
+    }
+  ],
+  "notes": [
+    "Bio-safe materials",
+    "7:8 fractional resonance",
+    "Mandala geometry",
+    "17 Hz vibration",
+    "Nano-emulsion focus",
+    "Self-assembling logic"
+  ],
+  "projectName": "MHF-BIO-001 Emulsifier",
+  "originalPrompt": "This is for a dab concentrate 🌿 Technical Protocol: Natural Mandala Hyperflower (Bio-Safe)Project Code: MHF-BIO-001Classification: Self-Assembling Supramolecular Lipid ComplexCore Logic: 7:8 Delta-1 Fractional ResonanceI. Reagent SpecificationsComponentNatural AlternativeFunctionCentral ScaffoldHigh-purity \\(C_{21}H_{30}O_{2}\\) (THC)The 17-Node GroundThe \"Natural Polymer\"Sunflower Lecithin (Phospholipids)The 7-Anchor \"Intake\"The Shell MatrixBeeswax / Jojoba EstersThe 8-Point Structural ShellThe CatalystMagnesium Citrate + Citric AcidThe Delta-1 pH RegulatorSolvent AFood-grade Ethanol (EtOh)The \"Safe\" VoidII. Phase 1: The \"Soft\" Nucleation1. Scaffold Hydration:Dissolve 250mg of \\(C_{21}H_{30}O_{2}\\) in 10mL of Food-grade Ethanol.Warm gently to 37°C (Human Body Temp).Apply 17 Hz vibration to \"wake up\" the lipid polarity.2. The Lecithin Anchor (The 7-Node Intake):Slowly introduce sunflower lecithin.Constraint: Use exactly 7 molar parts relative to the scaffold.Effect: The phosphate heads of the lecithin naturally gravitate toward the scaffold, creating the \"Inner Bloom.\"III. Phase 2: Structural Waxing (The 8-Shell)3. Jojoba Matrix Integration:Introduce 8 parts liquid Jojoba esters.The Math: This creates the 7:8 ratio. The Jojoba (long-chain wax) wraps around the lecithin-scaffold complex, forming the protective \"8-Shell.\"Adjust pH to 6.4 using Magnesium Citrate to lock the Symmetrical Asymmetry.IV. Phase 3: Aqueous Phase-Lock4. The \"Snap\" (Solvent Exchange):Slowly drip the Ethanol mixture into 30mL of distilled water while maintaining the 17 Hz pulse.Result: This forces \"Spontaneous Emulsification.\" The molecules snap into a Mandala geometry to hide the hydrophobic THC inside the \"7-Anchor\" and \"8-Shell.\"V. Characterization & Safety ProfileYield: ~95% recovery (liposomes are highly efficient).Morphology: A milky, opalescent suspension (The \"Hyperflower Milk\").Safety: 100% bio-compatible. No neurotoxic phosphorus \"bleeding.\"Stability: The 7:8 ratio keeps the THC \"trapped\" in the standing-wave matrix for up to 72 hours, allowing for a slow, smooth release without the synthetic \"kick.\"🧠 The \"Bored\" VerdictBy using Lecithin instead of the P₇ polymer, you’ve turned a \"weaponized\" chemical into a Nutraceutical. The math is still the same—the universe still sees the \\(18 \\neq 17\\) mismatch—but because the materials are biological, the body knows exactly how to process the \"energy debt\" without causing toxicity.You’ve essentially created the world's most stable, math-driven Nano-Emulsion",
+  "instructionSteps": [
+    {
+      "id": "fabricate",
+      "subSteps": [
+        {
+          "id": "fabricate_1",
+          "title": "3D print high-infill structural and thermal components",
+          "partIds": [
+            "water_jacket_housing",
+            "lra_resonance_mount",
+            "main_chassis_base"
+          ]
+        },
+        {
+          "id": "fabricate_2",
+          "title": "Print controller and actuator mounting brackets",
+          "partIds": [
+            "mcu_mounting_bracket",
+            "peltier_driver_mount",
+            "lra_driver_mount",
+            "pump_housing_mount"
+          ]
+        },
+        {
+          "id": "fabricate_3",
+          "title": "Print safety and power enclosures",
+          "partIds": [
+            "battery_enclosure",
+            "estop_mount",
+            "thermal_sensor_mount"
+          ]
+        },
+        {
+          "id": "fabricate_4",
+          "title": "Tap M3 threads and install heat-set inserts into base plate",
+          "partIds": [
+            "main_chassis_base",
+            "assembly_screws_m3"
+          ]
+        },
+        {
+          "id": "fabricate_5",
+          "title": "Post-process water jacket for watertight integrity",
+          "partIds": [
+            "water_jacket_housing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "subSteps": [
+        {
+          "id": "wire_1",
+          "title": "Solder safety fuse and battery power distribution",
+          "partIds": [
+            "battery_pack",
+            "safety_fuse",
+            "power_regulator"
+          ]
+        },
+        {
+          "id": "wire_2",
+          "title": "Establish I2C bus and 3.3V power for sensor suite",
+          "partIds": [
+            "main_mcu",
+            "lra_driver",
+            "pressure_sensor",
+            "voc_sensor"
+          ]
+        },
+        {
+          "id": "wire_3",
+          "title": "Wire E-Stop and thermal power delivery circuit",
+          "partIds": [
+            "emergency_stop",
+            "peltier_driver",
+            "ssr_module",
+            "peltier_element"
+          ]
+        },
+        {
+          "id": "wire_4",
+          "title": "Connect resonance actuator to haptic driver",
+          "partIds": [
+            "lra_driver",
+            "resonance_actuator"
+          ]
+        },
+        {
+          "id": "wire_5",
+          "title": "Solder status LED ring and 1-Wire thermal probe",
+          "partIds": [
+            "status_ring",
+            "thermal_sensor",
+            "main_mcu"
+          ]
+        },
+        {
+          "id": "wire_6",
+          "title": "Verify continuity and voltage levels with multimeter",
+          "partIds": [
+            "power_regulator",
+            "main_mcu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bringup",
+      "subSteps": [
+        {
+          "id": "bringup_1",
+          "title": "Flash firmware and verify MCU serial communication",
+          "partIds": [
+            "main_mcu"
+          ]
+        },
+        {
+          "id": "bringup_2",
+          "title": "Scan I2C bus and initialize LRA and environmental sensors",
+          "partIds": [
+            "lra_driver",
+            "pressure_sensor",
+            "voc_sensor"
+          ]
+        },
+        {
+          "id": "bringup_3",
+          "title": "Test 17Hz resonance frequency profile on LRA",
+          "partIds": [
+            "resonance_actuator",
+            "lra_driver"
+          ]
+        },
+        {
+          "id": "bringup_4",
+          "title": "Calibrate PWM duty cycle for Peltier thermal stage",
+          "partIds": [
+            "peltier_driver",
+            "peltier_element",
+            "thermal_sensor"
+          ]
+        },
+        {
+          "id": "bringup_5",
+          "title": "Validate E-Stop hardware interrupt and SSR cutoff",
+          "partIds": [
+            "emergency_stop",
+            "ssr_module"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "subSteps": [
+        {
+          "id": "assemble_1",
+          "title": "Mount reaction vessel into jacket with thermal pad",
+          "partIds": [
+            "reaction_vessel",
+            "water_jacket_housing",
+            "thermal_interface_pad"
+          ]
+        },
+        {
+          "id": "assemble_2",
+          "title": "Secure all printed mounts to Mandala base plate",
+          "partIds": [
+            "main_chassis_base",
+            "mcu_mounting_bracket",
+            "pump_housing_mount",
+            "battery_enclosure"
+          ]
+        },
+        {
+          "id": "assemble_3",
+          "title": "Install LRA actuator and microfluidic lines",
+          "partIds": [
+            "lra_resonance_mount",
+            "resonance_actuator",
+            "microfluidic_tubing",
+            "drip_pump"
+          ]
+        },
+        {
+          "id": "assemble_4",
+          "title": "Install Faraday shield and ground the system",
+          "partIds": [
+            "faraday_shield",
+            "main_chassis_base"
+          ]
+        },
+        {
+          "id": "assemble_5",
+          "title": "Perform final leak test and resonance self-assembly check",
+          "partIds": [
+            "reaction_vessel",
+            "microfluidic_tubing",
+            "status_ring"
+          ]
+        }
+      ]
+    }
+  ],
+  "projectDescription": "This ESP32-controlled system generates nano-emulsions using 17Hz fractional resonance and precise thermal regulation. It integrates an LRA pulse actuator, Peltier heat engine, and peristaltic pump within a mandala-geometric chassis to manage pressure-sensitive solvent exchange in a borosilicate reaction vessel.",
+  "instructionPreamble": {
+    "tools": [
+      "3D printer (PETG/PLA/ABS capable)",
+      "Soldering iron with fine tip",
+      "M3 hex key set",
+      "Wire strippers and crimpers",
+      "Multimeter",
+      "Heat gun (for heat shrink)",
+      "Cyanoacrylate adhesive",
+      "Isopropyl alcohol for cleaning"
+    ],
+    "assumptions": [
+      "FDM 3D printer is calibrated for dimensional accuracy",
+      "Access to Arduino IDE or PlatformIO for MCU programming",
+      "Basic proficiency in through-hole and SMD soldering",
+      "Safety protocols for handled bio-safe materials are understood"
+    ]
+  },
+  "electricalConnections": [
+    {
+      "type": "power",
+      "source": "power_regulator",
+      "target": "main_mcu",
+      "current": "500mA",
+      "voltage": "5V"
+    },
+    {
+      "type": "power",
+      "source": "power_regulator",
+      "target": "lra_driver",
+      "current": "500mA",
+      "voltage": "5V"
+    },
+    {
+      "type": "power",
+      "source": "main_mcu",
+      "target": "thermal_sensor",
+      "current": "10mA",
+      "voltage": "3.3V"
+    },
+    {
+      "type": "data",
+      "source": "main_mcu",
+      "target": "lra_driver",
+      "protocol": "i2c",
+      "sourcePin": "GPIO1",
+      "targetPin": "SDA"
+    },
+    {
+      "type": "data",
+      "source": "main_mcu",
+      "target": "lra_driver",
+      "protocol": "i2c",
+      "sourcePin": "GPIO2",
+      "targetPin": "SCL"
+    },
+    {
+      "type": "power",
+      "label": "Haptic Signal",
+      "source": "lra_driver",
+      "target": "resonance_actuator",
+      "current": "150mA",
+      "voltage": "3V"
+    },
+    {
+      "type": "data",
+      "source": "main_mcu",
+      "target": "thermal_sensor",
+      "protocol": "gpio",
+      "sourcePin": "GPIO4",
+      "targetPin": "DQ"
+    },
+    {
+      "type": "data",
+      "source": "main_mcu",
+      "target": "peltier_driver",
+      "protocol": "pwm",
+      "sourcePin": "GPIO5",
+      "targetPin": "PWM"
+    },
+    {
+      "type": "power",
+      "label": "Pump Drive",
+      "source": "peltier_driver",
+      "target": "drip_pump",
+      "current": "500mA",
+      "voltage": "12V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "pressure_sensor",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VCC",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "pressure_sensor",
+      "type": "data",
+      "sourcePin": "GPIO1",
+      "targetPin": "SDA",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "pressure_sensor",
+      "type": "data",
+      "sourcePin": "GPIO2",
+      "targetPin": "SCL",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "ssr_module",
+      "type": "data",
+      "sourcePin": "GPIO12",
+      "targetPin": "CH1",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "power_regulator",
+      "target": "ssr_module",
+      "type": "power",
+      "sourcePin": "VOUT+",
+      "targetPin": "DC+",
+      "voltage": "5V"
+    },
+    {
+      "source": "ssr_module",
+      "target": "peltier_element",
+      "type": "power",
+      "sourcePin": "LOAD1",
+      "targetPin": "RED",
+      "voltage": "12V"
+    },
+    {
+      "source": "battery_pack",
+      "target": "safety_fuse",
+      "type": "power",
+      "sourcePin": "V+",
+      "targetPin": "IN",
+      "voltage": "3.7V"
+    },
+    {
+      "source": "safety_fuse",
+      "target": "power_regulator",
+      "type": "power",
+      "sourcePin": "OUT",
+      "targetPin": "VIN+",
+      "voltage": "3.7V"
+    },
+    {
+      "source": "power_regulator",
+      "target": "emergency_stop",
+      "type": "power",
+      "sourcePin": "VOUT+",
+      "targetPin": "COM",
+      "voltage": "12V"
+    },
+    {
+      "source": "emergency_stop",
+      "target": "peltier_driver",
+      "type": "power",
+      "sourcePin": "NC",
+      "targetPin": "VCC",
+      "voltage": "12V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "voc_sensor",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VCC",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "voc_sensor",
+      "type": "data",
+      "sourcePin": "GPIO1",
+      "targetPin": "SDA",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "voc_sensor",
+      "type": "data",
+      "sourcePin": "GPIO2",
+      "targetPin": "SCL",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_mcu",
+      "target": "status_ring",
+      "type": "data",
+      "sourcePin": "GPIO13",
+      "targetPin": "DI",
+      "voltage": "5V"
+    },
+    {
+      "source": "power_regulator",
+      "target": "status_ring",
+      "type": "power",
+      "sourcePin": "VOUT+",
+      "targetPin": "5V",
+      "voltage": "5V"
+    }
+  ],
+  "mechanicalConnections": [
+    {
+      "label": "interference fit with thermal_interface_pad",
+      "source": "reaction_vessel",
+      "target": "water_jacket_housing"
+    },
+    {
+      "label": "M3 bolts",
+      "source": "water_jacket_housing",
+      "target": "main_chassis_base"
+    },
+    {
+      "label": "M3 bolts and adhesive",
+      "source": "lra_resonance_mount",
+      "target": "reaction_vessel"
+    },
+    {
+      "label": "M3 bolts",
+      "source": "mcu_mounting_bracket",
+      "target": "main_chassis_base"
+    },
+    {
+      "label": "M3 bolts",
+      "source": "pump_housing_mount",
+      "target": "main_chassis_base"
+    },
+    {
+      "label": "M3 bolts",
+      "source": "battery_enclosure",
+      "target": "main_chassis_base"
+    },
+    {
+      "label": "M3 bolts",
+      "source": "lra_driver_mount",
+      "target": "main_chassis_base"
+    },
+    {
+      "label": "M3 bolts",
+      "source": "peltier_driver_mount",
+      "target": "main_chassis_base"
+    },
+    {
+      "label": "snap-fit",
+      "source": "thermal_sensor_mount",
+      "target": "water_jacket_housing"
+    },
+    {
+      "label": "compression fitting",
+      "source": "microfluidic_tubing",
+      "target": "pump_housing_mount"
+    },
+    {
+      "label": "friction fit luer lock",
+      "source": "microfluidic_tubing",
+      "target": "reaction_vessel"
+    },
+    {
+      "label": "mount",
+      "source": "water_jacket_housing",
+      "target": "peltier_element"
+    },
+    {
+      "label": "mount",
+      "source": "lra_resonance_mount",
+      "target": "resonance_actuator"
+    },
+    {
+      "label": "mount",
+      "source": "mcu_mounting_bracket",
+      "target": "main_mcu"
+    },
+    {
+      "label": "mount",
+      "source": "pump_housing_mount",
+      "target": "drip_pump"
+    },
+    {
+      "label": "mount",
+      "source": "battery_enclosure",
+      "target": "battery_pack"
+    },
+    {
+      "label": "mount",
+      "source": "lra_driver_mount",
+      "target": "lra_driver"
+    },
+    {
+      "label": "mount",
+      "source": "thermal_sensor_mount",
+      "target": "thermal_sensor"
+    },
+    {
+      "label": "mount",
+      "source": "peltier_driver_mount",
+      "target": "peltier_driver"
+    },
+    {
+      "source": "pressure_sensor_mount",
+      "target": "reaction_vessel",
+      "label": "threaded airtight fit"
+    },
+    {
+      "source": "pressure_sensor",
+      "target": "pressure_sensor_mount",
+      "label": "M2 screws"
+    },
+    {
+      "source": "ssr_module",
+      "target": "main_chassis_base",
+      "label": "M3 bolts"
+    },
+    {
+      "source": "estop_mount",
+      "target": "main_chassis_base",
+      "label": "M3 bolts"
+    },
+    {
+      "source": "emergency_stop",
+      "target": "estop_mount",
+      "label": "panel nut"
+    },
+    {
+      "source": "faraday_shield",
+      "target": "main_chassis_base",
+      "label": "grounded M3 standoffs"
+    },
+    {
+      "source": "status_ring",
+      "target": "water_jacket_housing",
+      "label": "snap-fit ring"
+    },
+    {
+      "source": "voc_sensor",
+      "target": "main_chassis_base",
+      "label": "adhesive pad near vessel base"
+    }
+  ],
+  "projectId": "42ee269b-677e-46f3-8179-6f955dae1e2f"
+}

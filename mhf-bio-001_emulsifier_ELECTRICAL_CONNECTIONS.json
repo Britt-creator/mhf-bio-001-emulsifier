@@ -1,0 +1,191 @@
+[
+  {
+    "type": "power",
+    "source": "power_regulator",
+    "target": "main_mcu",
+    "current": "500mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "source": "power_regulator",
+    "target": "lra_driver",
+    "current": "500mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "source": "main_mcu",
+    "target": "thermal_sensor",
+    "current": "10mA",
+    "voltage": "3.3V"
+  },
+  {
+    "type": "data",
+    "source": "main_mcu",
+    "target": "lra_driver",
+    "protocol": "i2c",
+    "sourcePin": "GPIO1",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "main_mcu",
+    "target": "lra_driver",
+    "protocol": "i2c",
+    "sourcePin": "GPIO2",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "power",
+    "label": "Haptic Signal",
+    "source": "lra_driver",
+    "target": "resonance_actuator",
+    "current": "150mA",
+    "voltage": "3V"
+  },
+  {
+    "type": "data",
+    "source": "main_mcu",
+    "target": "thermal_sensor",
+    "protocol": "gpio",
+    "sourcePin": "GPIO4",
+    "targetPin": "DQ"
+  },
+  {
+    "type": "data",
+    "source": "main_mcu",
+    "target": "peltier_driver",
+    "protocol": "pwm",
+    "sourcePin": "GPIO5",
+    "targetPin": "PWM"
+  },
+  {
+    "type": "power",
+    "label": "Pump Drive",
+    "source": "peltier_driver",
+    "target": "drip_pump",
+    "current": "500mA",
+    "voltage": "12V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "pressure_sensor",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VCC",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "pressure_sensor",
+    "type": "data",
+    "sourcePin": "GPIO1",
+    "targetPin": "SDA",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "pressure_sensor",
+    "type": "data",
+    "sourcePin": "GPIO2",
+    "targetPin": "SCL",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "ssr_module",
+    "type": "data",
+    "sourcePin": "GPIO12",
+    "targetPin": "CH1",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "power_regulator",
+    "target": "ssr_module",
+    "type": "power",
+    "sourcePin": "VOUT+",
+    "targetPin": "DC+",
+    "voltage": "5V"
+  },
+  {
+    "source": "ssr_module",
+    "target": "peltier_element",
+    "type": "power",
+    "sourcePin": "LOAD1",
+    "targetPin": "RED",
+    "voltage": "12V"
+  },
+  {
+    "source": "battery_pack",
+    "target": "safety_fuse",
+    "type": "power",
+    "sourcePin": "V+",
+    "targetPin": "IN",
+    "voltage": "3.7V"
+  },
+  {
+    "source": "safety_fuse",
+    "target": "power_regulator",
+    "type": "power",
+    "sourcePin": "OUT",
+    "targetPin": "VIN+",
+    "voltage": "3.7V"
+  },
+  {
+    "source": "power_regulator",
+    "target": "emergency_stop",
+    "type": "power",
+    "sourcePin": "VOUT+",
+    "targetPin": "COM",
+    "voltage": "12V"
+  },
+  {
+    "source": "emergency_stop",
+    "target": "peltier_driver",
+    "type": "power",
+    "sourcePin": "NC",
+    "targetPin": "VCC",
+    "voltage": "12V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "voc_sensor",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VCC",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "voc_sensor",
+    "type": "data",
+    "sourcePin": "GPIO1",
+    "targetPin": "SDA",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "voc_sensor",
+    "type": "data",
+    "sourcePin": "GPIO2",
+    "targetPin": "SCL",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_mcu",
+    "target": "status_ring",
+    "type": "data",
+    "sourcePin": "GPIO13",
+    "targetPin": "DI",
+    "voltage": "5V"
+  },
+  {
+    "source": "power_regulator",
+    "target": "status_ring",
+    "type": "power",
+    "sourcePin": "VOUT+",
+    "targetPin": "5V",
+    "voltage": "5V"
+  }
+]

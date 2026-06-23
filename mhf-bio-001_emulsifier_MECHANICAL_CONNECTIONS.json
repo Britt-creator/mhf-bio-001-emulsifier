@@ -1,0 +1,137 @@
+[
+  {
+    "label": "interference fit with thermal_interface_pad",
+    "source": "reaction_vessel",
+    "target": "water_jacket_housing"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "water_jacket_housing",
+    "target": "main_chassis_base"
+  },
+  {
+    "label": "M3 bolts and adhesive",
+    "source": "lra_resonance_mount",
+    "target": "reaction_vessel"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "mcu_mounting_bracket",
+    "target": "main_chassis_base"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "pump_housing_mount",
+    "target": "main_chassis_base"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "battery_enclosure",
+    "target": "main_chassis_base"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "lra_driver_mount",
+    "target": "main_chassis_base"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "peltier_driver_mount",
+    "target": "main_chassis_base"
+  },
+  {
+    "label": "snap-fit",
+    "source": "thermal_sensor_mount",
+    "target": "water_jacket_housing"
+  },
+  {
+    "label": "compression fitting",
+    "source": "microfluidic_tubing",
+    "target": "pump_housing_mount"
+  },
+  {
+    "label": "friction fit luer lock",
+    "source": "microfluidic_tubing",
+    "target": "reaction_vessel"
+  },
+  {
+    "label": "mount",
+    "source": "water_jacket_housing",
+    "target": "peltier_element"
+  },
+  {
+    "label": "mount",
+    "source": "lra_resonance_mount",
+    "target": "resonance_actuator"
+  },
+  {
+    "label": "mount",
+    "source": "mcu_mounting_bracket",
+    "target": "main_mcu"
+  },
+  {
+    "label": "mount",
+    "source": "pump_housing_mount",
+    "target": "drip_pump"
+  },
+  {
+    "label": "mount",
+    "source": "battery_enclosure",
+    "target": "battery_pack"
+  },
+  {
+    "label": "mount",
+    "source": "lra_driver_mount",
+    "target": "lra_driver"
+  },
+  {
+    "label": "mount",
+    "source": "thermal_sensor_mount",
+    "target": "thermal_sensor"
+  },
+  {
+    "label": "mount",
+    "source": "peltier_driver_mount",
+    "target": "peltier_driver"
+  },
+  {
+    "source": "pressure_sensor_mount",
+    "target": "reaction_vessel",
+    "label": "threaded airtight fit"
+  },
+  {
+    "source": "pressure_sensor",
+    "target": "pressure_sensor_mount",
+    "label": "M2 screws"
+  },
+  {
+    "source": "ssr_module",
+    "target": "main_chassis_base",
+    "label": "M3 bolts"
+  },
+  {
+    "source": "estop_mount",
+    "target": "main_chassis_base",
+    "label": "M3 bolts"
+  },
+  {
+    "source": "emergency_stop",
+    "target": "estop_mount",
+    "label": "panel nut"
+  },
+  {
+    "source": "faraday_shield",
+    "target": "main_chassis_base",
+    "label": "grounded M3 standoffs"
+  },
+  {
+    "source": "status_ring",
+    "target": "water_jacket_housing",
+    "label": "snap-fit ring"
+  },
+  {
+    "source": "voc_sensor",
+    "target": "main_chassis_base",
+    "label": "adhesive pad near vessel base"
+  }
+]
